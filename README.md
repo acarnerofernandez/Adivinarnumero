@@ -1,0 +1,27 @@
+ 50
+ 
+MENOR
+
+ 30
+
+MAYOR
+
+ 40
+
+MENOR
+
+ 35
+
+MENOR
+
+ 33
+
+MENOR
+
+ 32
+
+MENOR
+
+ 31
+
+ACIERTO en 7 intentos
